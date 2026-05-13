@@ -1,3 +1,4 @@
+<?php
 add_action('wp_head', function () {
     // Nie nadpisuj, jeśli SEO plugin już to robi
     if (defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION') || defined('FLAVOR_SEO')) {
